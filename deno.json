@@ -1,0 +1,15 @@
+{
+  "tasks": {
+    "run": "deno run --allow-read --allow-write main.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "exceljs": "npm:exceljs@4.4.0",
+    "d3-array": "npm:d3-array@3.2.4",
+    "eunoia": "npm:@jolars/eunoia@1.10.2/web",
+    "eunoia/svg": "npm:@jolars/eunoia@1.10.2/svg"
+  },
+  "compilerOptions": {
+    "types": ["npm:@types/d3-array@3.2.1"]
+  }
+}
